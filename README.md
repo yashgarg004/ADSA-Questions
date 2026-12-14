@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0039-combination-sum](https://github.com/yashgarg004/ADSA-Questions/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/yashgarg004/ADSA-Questions/tree/master/0040-combination-sum-ii) |
 | [0051-n-queens](https://github.com/yashgarg004/ADSA-Questions/tree/master/0051-n-queens) |
+| [0063-unique-paths-ii](https://github.com/yashgarg004/ADSA-Questions/tree/master/0063-unique-paths-ii) |
 | [0066-plus-one](https://github.com/yashgarg004/ADSA-Questions/tree/master/0066-plus-one) |
 | [0074-search-a-2d-matrix](https://github.com/yashgarg004/ADSA-Questions/tree/master/0074-search-a-2d-matrix) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/yashgarg004/ADSA-Questions/tree/master/0081-search-in-rotated-sorted-array-ii) |
@@ -173,6 +174,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0063-unique-paths-ii](https://github.com/yashgarg004/ADSA-Questions/tree/master/0063-unique-paths-ii) |
 | [0074-search-a-2d-matrix](https://github.com/yashgarg004/ADSA-Questions/tree/master/0074-search-a-2d-matrix) |
 | [0542-01-matrix](https://github.com/yashgarg004/ADSA-Questions/tree/master/0542-01-matrix) |
 | [0695-max-area-of-island](https://github.com/yashgarg004/ADSA-Questions/tree/master/0695-max-area-of-island) |
@@ -249,6 +251,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0022-generate-parentheses](https://github.com/yashgarg004/ADSA-Questions/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/yashgarg004/ADSA-Questions/tree/master/0032-longest-valid-parentheses) |
+| [0063-unique-paths-ii](https://github.com/yashgarg004/ADSA-Questions/tree/master/0063-unique-paths-ii) |
 | [0131-palindrome-partitioning](https://github.com/yashgarg004/ADSA-Questions/tree/master/0131-palindrome-partitioning) |
 | [0213-house-robber-ii](https://github.com/yashgarg004/ADSA-Questions/tree/master/0213-house-robber-ii) |
 | [0542-01-matrix](https://github.com/yashgarg004/ADSA-Questions/tree/master/0542-01-matrix) |
